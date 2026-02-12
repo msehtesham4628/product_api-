@@ -67,3 +67,4 @@ def delete_product(product_id: int):
             del products_db[index]  # Remove product
             return {"message": "Product deleted successfully"}
     raise HTTPException(status_code=404, detail="Product not found")
+
